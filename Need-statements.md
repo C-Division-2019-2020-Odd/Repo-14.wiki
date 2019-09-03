@@ -19,13 +19,13 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 4.	The machine should be user friendly.(easy to use)
 5.   The machine  must cap the bottle tightly
 
-| objectives |	portable | Affordable |	cheaper	| Users Friendly	| Total |
+| objectives |	portable | Affordable |	cheaper	| Users Friendly	| Capping tightly | Total |
 | ---------- | --------- | ---------------- | --------- | ----------------- | --------- |
-| Portable |	*** |	0 |	0 |	0 |	0 |
-| Affordable |	1 |	*** |	1 |	0 |	2 |
-| Cheaper |	1 |	0 |	*** |	0 |	1 |
-| User friendly |	1 |	1 |	1 |	*** |	3 |
-| Capping Tightly | 
+| Portable |	*** |	0 |	0 |	0 |	1 | 1 |
+| Affordable |	1 |	*** |	1 |	0 |	1 | 3 |
+| Cheaper |	1 |	0 |	*** |	0 |	1 | 2 |
+| User friendly |	1 |	1 |	1 |	*** |	1 | 4 | 
+| Capping Tightly | 0 | 0 | 0 | 0 | *** | 0 |
 
 ## Problem Defination 
 The bottle capping machine should  be portable its easy to use. It must be cheaper and  parts can be  replaceable if damaged.
