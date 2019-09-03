@@ -43,8 +43,8 @@ The machine should  be portable and users friendly. It must be cheaper and affor
 1.	It must cap the bottles in a sequence.
 2.	Display when capping is over. 
 3.    It must display when there is a damage in the cap.
-4.      
+4.   The machine should sense filled bottles.
 
 ## Problem Defination
 The machine should  be portable and users friendly. It must be cheaper and affordable. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgsThe bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done. 
-It should display when there is a damage in the cap.
+It should display when there is a damage in the cap. The machine should sense filled bottles.
