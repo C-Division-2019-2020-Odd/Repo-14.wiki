@@ -44,6 +44,7 @@ The machine should  be portable and users friendly. It must be cheaper and affor
 2.	Display when capping is over. 
 3.    It must display when there is a damage in the cap.
 4.   The machine should sense filled bottles.
+5.   anti rotation mat prevents bottle from rotating
 
 ## Problem Defination
 The machine should  be portable and users friendly. It must be cheaper and affordable, it should cap tightly. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgsThe bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done. 
