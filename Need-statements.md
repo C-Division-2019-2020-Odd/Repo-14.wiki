@@ -21,10 +21,11 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 
 | objectives |	portable | Affordable |	cheaper	| Users Friendly	| Total |
 | ---------- | --------- | ---------------- | --------- | ----------------- | --------- |
-| Portable |	*** |	1 |	1 |	0 |	2 |
-| Affordable |	0 |	*** |	1 |	0 |	1 |
+| Portable |	*** |	0 |	0 |	0 |	0 |
+| Affordable |	1 |	*** |	1 |	0 |	2 |
 | Cheaper |	1 |	0 |	*** |	0 |	1 |
 | User friendly |	1 |	1 |	1 |	*** |	3 |
+| Capping Tightly | 
 
 ## Problem Defination 
 The bottle capping machine should  be portable its easy to use. It must be cheaper and  parts can be  replaceable if damaged.
@@ -36,14 +37,14 @@ The bottle capping machine should  be portable its easy to use. It must be cheap
 4.	Its dimensions are 3ft / 4ft / 6ft
 
 ## Problem definition
-The machine should  be portable and users friendly. It must be cheaper and affordable. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgs.
+The machine should  be portable and users friendly. It must be cheaper and affordable. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kg.
  
 ## Functions
 1.	It must cap the bottles in a sequence.
 2.	Display when capping is over. 
-3.      It must display when there is a damage in the cap.
+3.    It must display when there is a damage in the cap.
 4.      
 
 ## Problem Defination
-The bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done. 
+The machine should  be portable and users friendly. It must be cheaper and affordable. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgsThe bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done. 
 It should display when there is a damage in the cap.
