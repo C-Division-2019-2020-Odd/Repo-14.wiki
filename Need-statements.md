@@ -2,42 +2,48 @@
 ## Need statement 
 A foods Home outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping. 
 
-| Question                                  | Answer    |
-| ----------------------------------------- | --------- |
-| Is machine be should portable or not |  Portable |
-| What has to be size of the machine  |  2ft /2ft /2ft |
-| How much bottles it should cap in one min  | 7 per min |
-| Should the machine be  made up of metal |  Yes |
-| It should be automatic or manual |  Automatic |
-
+| Question                                  | Answer    | Objective | Functions | Constraints |
+| ----------------------------------------- | --------- | --------- | --------- | ----------- |
+| The machine should be portable or not |  Portable | Yes | No | No |
+| What has to be size of the machine  |  3ft /4ft /6ft | No | No | Yes |
+| How much bottles it should cap in one min  | 7 per min | No | No | Yes |
+| Should the machine be  made up of metal |  Yes | Yes | No | No |
+| It should be automatic or manual |  Automatic | No | Yes | No |
+| How much hours it should work in a day | 4 hours | No | No | Yes |
+| What should be the weight of the machine | 3Kg | No | No | Yes |
+| Machine shoukd be user friendly or not | Yes | Yes | No | No |
 ## Objectives
-1.	Portable
-2.	Easy to use
-3.	Cheaper
-4.	Parts should be replaceable if damaged
+1.	Portable.
+2.	Machine should Affordable. (low maintenance)
+3.	Cheaper.
+4.	The machine should be user friendly.(easy to use)
+5.   The machine  must cap the bottle tightly
 
-| objectives |	portable |	Easy to use |	cheaper	| Parts replaceable	| Total |
+| objectives |	portable | Affordable |	cheaper	| Users Friendly	| Total |
 | ---------- | --------- | ---------------- | --------- | ----------------- | --------- |
-| Portable |	*** |	0 |	1 |	1 |	2 |
-| Easy to use |	1 |	*** |	1 |	0 |	2 |
-| Cheaper |	1 |	0 |	*** |	1 |	2 |
-| Parts replaceable |	1 |	1 |	0 |	*** |	2 |
+| Portable |	*** |	1 |	1 |	0 |	2 |
+| Affordable |	0 |	*** |	1 |	0 |	1 |
+| Cheaper |	1 |	0 |	*** |	0 |	1 |
+| User friendly |	1 |	1 |	1 |	*** |	3 |
 
 ## Problem Defination 
-It is portable its easy to useIt is cheaper and  parts are replaceable if damaged.
+The bottle capping machine should  be portable its easy to use. It must be cheaper and  parts can be  replaceable if damaged.
 
 ## Constraints
 1.	It can cap 7 bottles per min
-2.	It does not exceed 5000 Rs
-3.	It need atleast 10V to work
-4.	Its dimensions are 2ft / 2ft / 2ft
+2.	The machine should not exceed 3kgs of weight.
+3.	It should be used 4 hours per day
+4.	Its dimensions are 3ft / 4ft / 6ft
 
 ## Problem definition
-The machine can cap 7 bottles per min. It does not exceed 5000 Rs. Dimensions are 2ft /2ft / 2ft and needs 10V to work.
+The machine should  be portable and users friendly. It must be cheaper and affordable. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgs.
  
 ## Functions
-1.	It automatically takes the bottles to seal
-2.	Display when capping is over 
+1.	It must cap the bottles in a sequence.
+2.	Display when capping is over. 
+3.      It must display when there is a damage in the cap.
+4.      
 
-## Problem Definition 
-Main thing is it automatically sense bottles and seal it properly and display the notification when the capping is done. 
+## Problem Defination
+The bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done. 
+It should display when there is a damage in the cap.
