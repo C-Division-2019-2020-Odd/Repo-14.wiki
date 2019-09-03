@@ -13,9 +13,9 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 | What should be the weight of the machine | 3Kg | No | No | Yes |
 | Machine shoukd be user friendly or not | Yes | Yes | No | No |
 ## Objectives
-1.	Portable.
+1.	The machine must be portable.
 2.	Machine should Affordable. (low maintenance)
-3.	Cheaper.
+3.	The machine must be cheaper.
 4.	The machine should be user friendly.(easy to use)
 5.   The machine  must cap the bottle tightly
 
