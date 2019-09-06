@@ -1,4 +1,8 @@
 # Bottle cap machine 
+## Need statement 
+A foods Home outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping. 
+
+###  Bottle capping machine
 The Kinex Auto-Mate™ is an automatic screw capping machine that mounts to an existing conveyor. At a rate of up to 35 caps per minute, the Auto-Mate™ tightens caps from 10 - 130mm in diameter, and accommodates bottles from 0.5 - 12 inches wide. We designed the Auto-Mate™ to provide our customers with a completely turn-key, self-contained, and easy to adjust automatic bottle capping machine.
 The Auto-Mate™ automatic cap tightener features a touchscreen display and easy to navigate menu. It displays real time production information, including the number of caps it has tightened and the production rate in bottles per minute. All program adjustments are at your fingertips to provide you with complete control over the capping machine. Capping programs can be saved and stored for future use.
 ![machine](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
