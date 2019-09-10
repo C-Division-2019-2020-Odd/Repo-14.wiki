@@ -8,7 +8,11 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 
 | Inputs | Outputs |
 | ------ |---------|
-|
+| Electricity | Sound |
+| Data | Notification |
+
+### Functions of the system 
+1. 
 
 
 
