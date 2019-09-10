@@ -8,8 +8,15 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 
 | Inputs | Outputs |
 | ------ |---------|
-| Electricity | Sound |
+| Electric Energy | Sound |
 | Data | Notification |
+| Caps | Capped Bottles |
+
+### Black Box Model 
+| Input | Functions | Output |
+|------ | ------- | ------ |
+| Electricity | Electric energy => Mechanical Energy | Sound |
+| Data |  
 
 ### Functions of the system 
 1. It must cap the bottles in a sequence.
@@ -19,16 +26,4 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 5. Anti rotation mat prevents bottle from rotating.
 6. Calculates and displaying the production of bottles\minute.
 7. Saves and stores capping programs for future use. 
-
-:arrow_right:
-
-:arrow_upper_right:
- 
-'=>'
-
-
-
-
-
-
 
