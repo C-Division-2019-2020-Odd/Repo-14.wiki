@@ -20,7 +20,11 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 6. Calculates and displaying the production of bottles\minute.
 7. Saves and stores capping programs for future use. 
 
+:arrow_right:
 
+:arrow_upper_right:
+ 
+'=>'
 
 
 
