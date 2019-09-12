@@ -18,6 +18,8 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 | Electricity | Electric energy => Mechanical Energy | Sound |
 | Data |  
 
+
+
 ### Functions of the system 
 1. It must cap the bottles in a sequence.
 2. Display when capping is over.
