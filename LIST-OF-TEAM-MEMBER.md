@@ -4,7 +4,7 @@
 A foods Home outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping. 
 
 ### Problems Defination
- The capping machine is synchronized with the filling machine. The Al foil, which is usually the capping material, has to pass through a plain or embossed on the die and a punch which is reciprocated o the die. The foil is self lubricated which otherwise will not cut the edges smooth. The foil thickness ranges from 0.04 to 0.05µm. The dia is 38mm and one kg Al foil may give about 3000 caps and a roll of foil may weigh 5 or 6 kg. Plain, coloured or lacquered foils are used.
+The machine should be portable and users friendly. It must be cheaper and affordable, it should cap tightly. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgsThe bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done.the machine must stop rotating when cap is antirotating.the machine should calculates and display the production of bottlrs\minute It should display when there is a damage in the cap. The machine should sense filled bottles
 
 | Inputs | Outputs |
 | ------ |---------|
