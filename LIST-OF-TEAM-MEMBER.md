@@ -13,11 +13,8 @@ The machine should be portable and users friendly. It must be cheaper and afford
 | Caps | Capped Bottles |
 
 ### Black Box Model 
-| Input | Functions | Output |
-|------ | ------- | ------ |
-| Electricity | Electric energy => Mechanical Energy | Sound |
-| Data |  
 
+![black box](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/456321.png)
 
 
 ### Functions of the system 
