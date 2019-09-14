@@ -26,3 +26,7 @@ The machine should be portable and users friendly. It must be cheaper and afford
 6. Calculates and displaying the production of bottles\minute.
 7. Saves and stores capping programs for future use. 
 
+![Function tree](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Untitled%2022.png)
+
+![Glass Box](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Glass%20Box.png)
+
