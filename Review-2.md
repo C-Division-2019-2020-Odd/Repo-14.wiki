@@ -27,7 +27,9 @@ The machine should be portable and users friendly. It must be cheaper and afford
 7. Saves and stores capping programs for future use. 
 
 ### Function Tree
-![Function tree](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Untitled%2022.png)
+![t](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/tree.png)
 
-![Glass Box](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Glass%20Box.png)
+![Glass box](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/gLASS%20BOX%201.png)
+
+![MOrphological chat](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Mor.png)
 
