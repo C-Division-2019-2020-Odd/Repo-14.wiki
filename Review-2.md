@@ -31,5 +31,7 @@ The machine should be portable and users friendly. It must be cheaper and afford
 
 ![Glass box](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/gLASS%20BOX%201.png)
 
-![MOrphological chat](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Mor.png)
+## Morphological Chart
+![m](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/mooor.png)
+
 
