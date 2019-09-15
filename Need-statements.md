@@ -44,7 +44,7 @@ The machine should  be portable and users friendly. It must be cheaper and affor
 2.	Display when capping is over. 
 3.    It must display when there is a damage in the cap.
 4.   The machine should sense filled bottles.
-5.   anti rotation prevents bottle from rotating.
+5.   anti rotation mat prevents bottle from rotating.
 6.   calculates and displaying the production of bottles\minute.
 7.    saves and stores capping programs for future use.
 
