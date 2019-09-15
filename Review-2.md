@@ -4,7 +4,7 @@
 A foods Home outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping. 
 
 ### Problems Defination
-The machine should be portable and users friendly. It must be cheaper and affordable, it should cap tightly. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgsThe bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done.the machine must stop rotating when cap is antirotating.the machine should calculates and display the production of bottlrs\minute It should display when there is a damage in the cap. The machine should sense filled bottles
+The machine should be portable and users friendly. It must be cheaper and affordable, it should cap tightly. The bottle should cap 7 bottles per minute. Dimensions should be 3ft /4ft / 6ft. It should work 4 hours in a day. Weight should not exceed 3kgs The bottle capping machine must cap the bottles in a sequence and display the notification when the capping is done.the machine must stop rotating when cap is anti rotating .the machine should calculates and display the production of bottles\minute It should display when there is a damage in the cap. The machine should sense filled bottles
 
 | Inputs | Outputs |
 | ------ |---------|
