@@ -1,14 +1,11 @@
 ## # Need Statemants
 A foods Home outlet prepares soft drinks and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic capping.                            
-# **Design 1**
-![Design 1](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Design%201.jfif)
-# **Design 2**
-![Design 2](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/b22e4b70-e1f3-4695-9241-d88b0152644f.jfif)
- # **Design 3**
-![Design 3](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Naveen.jpeg)
-# **Design 4**
-![Design 4](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Design%204.jfif)
+# Designs
+    1                                                                 2
+![design 1 2](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/design%20(1).png)
 
+    3                                                                    4
+![design3 4](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/design%20(2).png)
 ## Weightage for the stated Objectives.
 
 | Objectives | Weightage |
