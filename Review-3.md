@@ -5,7 +5,7 @@ A foods Home outlet prepares soft drinks and stores them in plastic bottles. Bec
 ![design 1 2](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/design%20(1).png)
 
     3                                                                    4
-![design3 4](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/design%20(2).png)
+![design 3 4](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/design%20(2%20new)%20111.jpg)
 ## Weightage for the stated Objectives.
 
 | Objectives | Weightage |
