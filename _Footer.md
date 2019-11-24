@@ -1,1 +1,0 @@
- # we selected the idea 4 because it obey all required things for proper machine
