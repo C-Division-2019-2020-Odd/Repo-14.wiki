@@ -6,3 +6,19 @@
 ## Designing of base and stand
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/base.ipt)
+
+## CIRCUIT
+### Sprint 1
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/SPT1.png)
+### Sprint 2
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/SPT2.png)
+### Sprint 3
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/SPT%203.png)
+
+### Final Circuit
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/FINAL%20CIRCUIT.png)
+
+# Flow Chart
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/1.png)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/2.png)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/3.png)
