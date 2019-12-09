@@ -24,6 +24,8 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Screenshot%20(23).png)
 
+## Assembly of all sprints
+
 # CIRCUIT
 ### Sprint 1
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/SPT1.png)
