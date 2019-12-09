@@ -22,3 +22,7 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/1.png)
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/2.png)
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/3.png)
+
+## Battery Sizing
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/battery1.png)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/battery2.png)
