@@ -7,6 +7,10 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Screenshot%20(25).png)
 
+## Designing of stepper motor
+
+
+
 ## CIRCUIT
 ### Sprint 1
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/SPT1.png)
