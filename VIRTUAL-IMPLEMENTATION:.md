@@ -13,7 +13,7 @@
 
 ## Designing of cap holder
 
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/Screenshot%20(21).png)
 
 ## CIRCUIT
 ### Sprint 1
