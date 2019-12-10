@@ -2,10 +2,14 @@
 
 Our product first sprint is conveyor belt . which consist one DC motor with 30 RPM and we made belt with rubber tire.
 and we also used nylon rods.
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/WhatsApp%20Image%202019-12-10%20at%208.58.08%20AM.jpeg)
+
 # SPRINT 2:
 Our sprint 2 is storage of caps in which we used stepper motor and foam sheet.
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/WhatsApp%20Image%202019-12-10%20at%208.58.07%20AM.jpeg)
 # SPRINT 3:
 Our sprint 3 is capping section.in which two DC motors are used. One for lifting another motor with screw mechanism  and other for fitting cap to bottle.
+![](https://github.com/C-Division-2019-2020-Odd/Repo-14/blob/master/WhatsApp%20Image%202019-12-10%20at%208.58.08%20AM%20(1).jpeg)
 Our product C programm:
 
 #include <Stepper.h>
