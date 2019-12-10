@@ -7,3 +7,90 @@ Our sprint 2 is storage of caps in which we used stepper motor and foam sheet.
 # SPRINT 3:
 Our sprint 3 is capping section.in which two DC motors are used. One for lifting another motor with screw mechanism  and other for fitting cap to bottle.
 Our product C programm:
+
+#include <Stepper.h>
+Stepper myStepper(512, 40, 41, 42, 43);
+
+void setup() 
+{
+  Serial.begin(9600);
+  pinMode(13,OUTPUT);
+  pinMode(2,OUTPUT);
+  pinMode(9,OUTPUT);
+  pinMode(10,OUTPUT);
+  pinMode(5,OUTPUT);
+  pinMode(6,OUTPUT);
+  myStepper.setSpeed(5);
+}
+
+void loop() 
+  
+{
+ if(Serial.available())
+ {
+  char Serial_data=Serial.read();
+  
+  
+  if(Serial_data=='q')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(9,HIGH);
+   digitalWrite(10,LOW);
+  }
+  if(Serial_data=='w')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(9,LOW);
+   digitalWrite(10,LOW);
+  }
+  if(Serial_data=='e')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(9,LOW);
+   digitalWrite(10,HIGH);
+  }
+  if(Serial_data=='a')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(5,HIGH);
+   digitalWrite(6,LOW);
+  }
+  if(Serial_data=='s')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(5,LOW);
+   digitalWrite(6,LOW);
+  }
+  if(Serial_data=='d')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(5,LOW);
+   digitalWrite(6,HIGH);
+  }
+    if(Serial_data=='z')//capper:
+  {
+   Serial.println(Serial_data);
+   digitalWrite(13,HIGH); 
+   digitalWrite(2,LOW);
+  }
+    if(Serial_data=='x')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(13,LOW);
+   digitalWrite(2,LOW);
+  }
+    if(Serial_data=='c')
+  {
+   Serial.println(Serial_data);
+   digitalWrite(13,LOW);
+   digitalWrite(2,HIGH);
+  }  
+    if(Serial_data=='1')//stepper:
+  {
+   Serial.println(Serial_data);
+   myStepper.step(455);
+  
+  }
+}
+}
+
